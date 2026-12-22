@@ -1,0 +1,13 @@
+
+# Dataset (download separately from Kaggle)
+data/all_tickets_processed_improved_v3.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# macOS metadata
+.DS_Store
